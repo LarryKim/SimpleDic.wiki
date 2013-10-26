@@ -1,3 +1,5 @@
+## Simple Dic ::: Information 
+
 [Read me](https://docs.google.com/document/d/105rgnM1ZqK4Xl43z7O-TxZEoTxtqDEVkrP3uikEPWrs/edit?usp=sharing)
 
 [Install](https://chrome.google.com/webstore/detail/simple-dic/nckcfdmjoihejoigkinnajfaeepfgaak)
