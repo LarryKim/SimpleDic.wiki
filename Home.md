@@ -1,5 +1,7 @@
 ### Simple Dic ::: Dictionary chrome extension
 
+![Simple Dic](https://raw.github.com/LarryKim/SimpleDic/master/icon/icon-128.png)
+
 [Read me](https://docs.google.com/document/d/105rgnM1ZqK4Xl43z7O-TxZEoTxtqDEVkrP3uikEPWrs/edit?usp=sharing)
 
 [Install](https://chrome.google.com/webstore/detail/simple-dic/nckcfdmjoihejoigkinnajfaeepfgaak)
