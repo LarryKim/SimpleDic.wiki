@@ -2,5 +2,5 @@
 
 [Download](https://chrome.google.com/webstore/detail/simple-dic/nckcfdmjoihejoigkinnajfaeepfgaak)
 
-[Screen-shot]
+**[Screen-shot]**<br>
 ![screen-shot](https://lh5.googleusercontent.com/EmbS7h3O75oc0RrvHV3kx_JyUXUdHt9YWVn9raTSv5vXXXy4fPDl7DPjLjZqOMRrEfP0ELwy0tI=s640-h400-e365-rw)
