@@ -1,4 +1,4 @@
-## Simple Dic ::: Dictionary chrome extension
+### Simple Dic ::: Dictionary chrome extension
 
 [Read me](https://docs.google.com/document/d/105rgnM1ZqK4Xl43z7O-TxZEoTxtqDEVkrP3uikEPWrs/edit?usp=sharing)
 
