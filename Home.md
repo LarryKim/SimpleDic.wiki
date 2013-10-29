@@ -8,5 +8,9 @@
 
 [Source code](https://github.com/LarryKim/SimpleDic)
 
-**[Screen-shot]**<br>
-![screen-shot](https://lh5.googleusercontent.com/EmbS7h3O75oc0RrvHV3kx_JyUXUdHt9YWVn9raTSv5vXXXy4fPDl7DPjLjZqOMRrEfP0ELwy0tI=s640-h400-e365-rw)
+**[Screen-shots]**<br>
+![Screen-shot01](https://lh6.googleusercontent.com/ejthY9-hTEq9Bqwltohk1eRcszweUOL6O1FIRN8CB_gHptBLXcmEs4RzhWGW1ynE0uSdBu6eAA=s640-h400-e365-rw)
+
+![screen-shot02](https://lh5.googleusercontent.com/bZprIULLr8dw6XiO9z5SDj9lrYoDlGzZM1xzZP7BSG_vsJiuLV-aVbXXbx8BYWVvUPRheNrJJco=s640-h400-e365-rw)
+
+![screen-shot03](https://lh5.googleusercontent.com/PP7bB520kACL7NX3uh2dFAMsZ7ZVkfho2nWCsUNIqycOMljN_SBzC2aY1mqTxDh_JqiPKWnqcZg=s640-h400-e365-rw)
