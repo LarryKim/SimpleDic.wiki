@@ -14,3 +14,8 @@
 ![screen-shot02](https://lh5.googleusercontent.com/bZprIULLr8dw6XiO9z5SDj9lrYoDlGzZM1xzZP7BSG_vsJiuLV-aVbXXbx8BYWVvUPRheNrJJco=s640-h400-e365-rw)
 
 ![screen-shot03](https://lh5.googleusercontent.com/PP7bB520kACL7NX3uh2dFAMsZ7ZVkfho2nWCsUNIqycOMljN_SBzC2aY1mqTxDh_JqiPKWnqcZg=s640-h400-e365-rw)
+
+
+**[Troubleshooting]<br>
+   - https issue : https://support.google.com/chrome/answer/1342714?hl=en
+     Click this icon(https://lh5.ggpht.com/GaF5ZPlgk5wUvrtmzPYlqPtMml33ZJH3bnxG6dKbZRJ_FT0bAZWo2MFKmvZIbwpa_jevXFwW=w19) on the address bar and allow loading of the extension script.
